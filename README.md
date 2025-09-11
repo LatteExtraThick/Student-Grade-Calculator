@@ -3,5 +3,5 @@ This Python script is a simple console-based tool designed to calculate a studen
 - Calculates:
 - Total Marks
 - Average Marks
-- Grade based on average percentage
+- Grades based on average percentage
 - Displays a clean summary of the results
